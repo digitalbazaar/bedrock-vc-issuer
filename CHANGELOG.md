@@ -1,5 +1,10 @@
 # bedrock-vc-issuer ChangeLog
 
+## 31.5.0 - 2026-12-dd
+
+### Changed
+- Use `@bedrock/service-core@12`.
+
 ## 31.4.0 - 2026-10-03
 
 ### Changed
